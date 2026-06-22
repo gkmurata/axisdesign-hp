@@ -99,22 +99,13 @@
     setTimeout(() => { isScrolling = false; }, SCROLL_COOLDOWN);
   }
 
-  /* Wheel */
+  const isMobile = () => window.innerWidth <= 768;
+
+  /* Wheel — デスクトップのみ */
   mainEl.addEventListener('wheel', (e) => {
+    if (isMobile()) return;
     e.preventDefault();
     if (isScrolling) return;
-
-    // In contact section, let contact-body scroll internally first
-    if (SECTIONS[currentIndex] === 'contact') {
-      const cb = document.querySelector('.contact-body');
-      if (cb) {
-        const atBottom = cb.scrollTop + cb.clientHeight >= cb.scrollHeight - 2;
-        const atTop = cb.scrollTop <= 0;
-        if (e.deltaY > 0 && !atBottom) { cb.scrollTop += e.deltaY; return; }
-        if (e.deltaY < 0 && !atTop)    { cb.scrollTop += e.deltaY; return; }
-      }
-    }
-
     if (e.deltaY > 0) {
       goToSection(currentIndex + 1);
     } else if (e.deltaY < 0) {
@@ -122,13 +113,14 @@
     }
   }, { passive: false });
 
-  /* Touch */
+  /* Touch — デスクトップのみ（モバイルは自然スクロール） */
   let touchStartY = 0;
   mainEl.addEventListener('touchstart', (e) => {
     touchStartY = e.touches[0].clientY;
   }, { passive: true });
 
   mainEl.addEventListener('touchend', (e) => {
+    if (isMobile()) return;
     if (isScrolling) return;
     const delta = touchStartY - e.changedTouches[0].clientY;
     if (Math.abs(delta) < 30) return;
@@ -139,8 +131,9 @@
     }
   }, { passive: true });
 
-  /* Keyboard */
+  /* Keyboard — デスクトップのみ */
   document.addEventListener('keydown', (e) => {
+    if (isMobile()) return;
     if (isScrolling) return;
     if (e.key === 'ArrowDown' || e.key === 'PageDown') {
       e.preventDefault(); goToSection(currentIndex + 1);
@@ -156,13 +149,11 @@
   const hamburger = document.getElementById('hamburger');
   const nav = document.getElementById('nav');
 
-  mainEl.addEventListener('scroll', () => {
-    if (mainEl.scrollTop > 10) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
-    }
-  });
+  function updateHeaderBg(pos) {
+    header.classList.toggle('scrolled', pos > 10);
+  }
+  mainEl.addEventListener('scroll', () => updateHeaderBg(mainEl.scrollTop));
+  window.addEventListener('scroll', () => updateHeaderBg(window.scrollY));
 
   hamburger.addEventListener('click', () => {
     hamburger.classList.toggle('open');
@@ -185,9 +176,17 @@
       if (!target || !target.startsWith('#')) return;
       const id = target.slice(1);
       const idx = SECTIONS.indexOf(id);
-      if (idx !== -1) goToSection(idx);
+      if (idx !== -1) {
+        if (isMobile()) {
+          const el = document.getElementById(id);
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        } else {
+          goToSection(idx);
+        }
+      }
       nav.classList.remove('open');
       hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-label', 'メニューを開く');
     });
   });
 
