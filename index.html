@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AXIS design | Webデザイン・ホームページ制作</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <svg id="loader-svg" viewBox="0 0 600 120" xmlns="http://www.w3.org/2000/svg">
+      <text id="loader-text" x="50%" y="75%" text-anchor="middle"
+        font-family="Space Grotesk, sans-serif" font-size="72" font-weight="700"
+        fill="transparent" stroke="#00d4ff" stroke-width="1.5">AXIS design</text>
+    </svg>
+    <div id="loader-bar"><div id="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div id="cursor"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#home" class="logo" data-nav="home">AXIS<span>design</span></a>
+      <nav id="nav">
+        <ul>
+          <li><a href="#service" data-nav="service">Service</a></li>
+          <li><a href="#works" data-nav="works">Works</a></li>
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#news" data-nav="news">News</a></li>
+          <li><a href="#contact" data-nav="contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== SIDE NAV DOTS ===== -->
+  <nav id="side-nav">
+    <ul>
+      <li><button data-target="home" class="dot active" aria-label="Home"></button></li>
+      <li><button data-target="service" class="dot" aria-label="Service"></button></li>
+      <li><button data-target="works" class="dot" aria-label="Works"></button></li>
+      <li><button data-target="about" class="dot" aria-label="About"></button></li>
+      <li><button data-target="news" class="dot" aria-label="News"></button></li>
+      <li><button data-target="contact" class="dot" aria-label="Contact"></button></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main">
+
+    <!-- HOME -->
+    <section id="home" class="section">
+      <div class="hero-bg">
+        <div class="hero-orb orb1"></div>
+        <div class="hero-orb orb2"></div>
+        <div class="hero-orb orb3"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="hero-content reveal">
+        <p class="hero-label">Web Design &amp; Creative Agency</p>
+        <h1 class="hero-title">
+          <span>CREATE</span>
+          <span>YOUR</span>
+          <span>VISION.</span>
+        </h1>
+        <p class="hero-sub">デジタルの力で、あなたのブランドを世界へ。<br>戦略的なWebデザインで、ビジネスの可能性を最大化します。</p>
+        <div class="hero-btns">
+          <a href="#works" class="btn btn-primary">WORKS を見る</a>
+          <a href="#contact" class="btn btn-outline">お問い合わせ</a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div class="scroll-line"><div class="scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- SERVICE -->
+    <section id="service" class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <p class="section-label">SERVICE</p>
+          <h2 class="section-title">私たちのサービス</h2>
+          <p class="section-desc">ブランド戦略からデザイン、開発、運用まで。<br>Webに関わるすべてをワンストップでご提供します。</p>
+        </div>
+        <div class="service-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="8" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M16 44h16M24 36v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M14 20l4 4-4 4M22 28h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Webデザイン</h3>
+            <p>ブランドイメージを体現する、記憶に残るビジュアルデザイン。ユーザー心理を深く理解した直感的なインターフェースで、訪問者を顧客へと変えます。</p>
+            <div class="service-num">01</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 4L4 16v16l20 12 20-12V16L24 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M24 4v28M4 16l20 12 20-12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>コーポレートサイト制作</h3>
+            <p>企業価値を最大限に伝える戦略的なコーポレートサイト。採用強化・ブランディング・営業支援の三位一体でビジネス成長を加速します。</p>
+            <div class="service-num">02</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2"/>
+                <path d="M6 18h36M18 18v24" stroke="currentColor" stroke-width="2"/>
+                <circle cx="30" cy="30" r="5" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>ECサイト構築</h3>
+            <p>売れる仕組みを設計した高機能ECサイトの構築。カート・決済・在庫管理をシームレスに統合し、コンバージョン最大化を実現します。</p>
+            <div class="service-num">03</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="14" r="6" stroke="currentColor" stroke-width="2"/>
+                <path d="M10 38c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M32 28l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>UI/UXデザイン</h3>
+            <p>ユーザー体験を最優先にした設計・設計。調査・プロトタイピング・テストのサイクルで、使われるプロダクトを生み出します。</p>
+            <div class="service-num">04</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works" class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <p class="section-label">WORKS</p>
+          <h2 class="section-title">制作実績</h2>
+          <p class="section-desc">これまでに手がけた主な制作実績をご紹介します。</p>
+        </div>
+        <div class="works-slider-wrap reveal">
+          <div class="works-slider" id="worksSlider">
+            <div class="works-slide">
+              <div class="works-img" style="background: linear-gradient(135deg, #1a1a3e 0%, #0d3b6e 100%);">
+                <div class="works-img-label">Corporate Site</div>
+              </div>
+              <div class="works-info">
+                <p class="works-category">コーポレートサイトリニューアル</p>
+                <h3 class="works-client">株式会社テラスタイル</h3>
+                <p class="works-detail">建設・不動産業向けのブランディングを重視したコーポレートサイト。採用コンテンツの強化と問い合わせ導線を最適化し、リニューアル後3ヶ月でリード数150%増を達成。</p>
+                <div class="works-tags"><span>Design</span><span>CMS</span><span>SEO</span></div>
+              </div>
+            </div>
+            <div class="works-slide">
+              <div class="works-img" style="background: linear-gradient(135deg, #0a2a1a 0%, #0d6e4a 100%);">
+                <div class="works-img-label">Group Site</div>
+              </div>
+              <div class="works-info">
+                <p class="works-category">グループサイト構築</p>
+                <h3 class="works-client">NEXGEN Holdings</h3>
+                <p class="works-detail">複数事業会社を持つホールディングスのグループサイト。各子会社サイトとのデザイン統一感を保ちながら、IRページ・ESG情報を完備したグローバル対応サイトを実現。</p>
+                <div class="works-tags"><span>Design</span><span>多言語対応</span><span>IR</span></div>
+              </div>
+            </div>
+            <div class="works-slide">
+              <div class="works-img" style="background: linear-gradient(135deg, #2a1000 0%, #8b3a00 100%);">
+                <div class="works-img-label">Restaurant Site</div>
+              </div>
+              <div class="works-info">
+                <p class="works-category">飲食店公式サイト</p>
+                <h3 class="works-client">Blue Ocean Restaurant</h3>
+                <p class="works-detail">高級レストランチェーンのブランドサイト。料理・空間の魅力を最大限に伝える没入型デザインと、予約システムのシームレスな統合で顧客体験を向上。</p>
+                <div class="works-tags"><span>Design</span><span>予約連携</span><span>SNS</span></div>
+              </div>
+            </div>
+            <div class="works-slide">
+              <div class="works-img" style="background: linear-gradient(135deg, #0a1a2a 0%, #0a4a6e 100%);">
+                <div class="works-img-label">Medical Site</div>
+              </div>
+              <div class="works-info">
+                <p class="works-category">医療法人Webサイト</p>
+                <h3 class="works-client">Medi Link 医療グループ</h3>
+                <p class="works-detail">患者さんの不安を和らげる温かみのあるデザインと、診療科・医師検索・WEB予約を統合した使いやすい医療サイト。アクセシビリティ基準AA準拠。</p>
+                <div class="works-tags"><span>Design</span><span>予約システム</span><span>A11y</span></div>
+              </div>
+            </div>
+            <div class="works-slide">
+              <div class="works-img" style="background: linear-gradient(135deg, #1a0a2a 0%, #5a0a8a 100%);">
+                <div class="works-img-label">Brand Site</div>
+              </div>
+              <div class="works-info">
+                <p class="works-category">ブランドサイト制作</p>
+                <h3 class="works-client">Artisan Tokyo</h3>
+                <p class="works-detail">国内外に展開するラグジュアリーブランドのフラッグシップサイト。インタラクティブなアニメーションとEC機能を融合させ、オンライン売上200%アップを達成。</p>
+                <div class="works-tags"><span>Design</span><span>EC連携</span><span>Animation</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="works-controls">
+            <button class="works-btn works-prev" id="worksPrev" aria-label="前へ">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="works-dots" id="worksDots"></div>
+            <button class="works-btn works-next" id="worksNext" aria-label="次へ">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-inner about-inner">
+        <div class="about-left reveal">
+          <p class="section-label">ABOUT</p>
+          <h2 class="section-title">私たちについて</h2>
+          <p class="about-lead">2017年の創業以来、「デザインでビジネスを動かす」という信念のもと、国内外300社以上のWeb制作・ブランディングを手がけてきました。</p>
+          <p class="about-body">単なる見た目の美しさではなく、ビジネス課題を解決するためのデザインを追求。マーケティング・UX・技術が融合したチームが、戦略立案から納品後の運用まで一貫してサポートします。</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="8">0</span>
+              <span class="stat-unit">年</span>
+              <span class="stat-label">創業</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="320">0</span>
+              <span class="stat-unit">件+</span>
+              <span class="stat-label">制作実績</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="98">0</span>
+              <span class="stat-unit">%</span>
+              <span class="stat-label">顧客満足度</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right reveal">
+          <table class="company-table">
+            <tbody>
+              <tr><th>社名</th><td>AXIS design 株式会社</td></tr>
+              <tr><th>設立</th><td>2017年4月</td></tr>
+              <tr><th>代表取締役</th><td>山田 大輝</td></tr>
+              <tr><th>所在地</th><td>〒150-0002<br>東京都渋谷区渋谷2-14-13<br>渋谷岡本ビル5F</td></tr>
+              <tr><th>従業員数</th><td>28名（2025年4月現在）</td></tr>
+              <tr><th>事業内容</th><td>Webデザイン・開発、コーポレートサイト・ECサイト制作、UI/UXデザイン、ブランディング、Webコンサルティング</td></tr>
+              <tr><th>取引実績</th><td>上場企業・スタートアップ・医療・飲食・製造など幅広い業種</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <p class="section-label">NEWS</p>
+          <h2 class="section-title">最新情報</h2>
+        </div>
+        <div class="news-grid">
+          <article class="news-card reveal">
+            <div class="news-meta">
+              <time datetime="2025-06-10">2025.06.10</time>
+              <span class="news-badge badge-info">お知らせ</span>
+            </div>
+            <h3 class="news-title">2025年度新卒・中途採用の応募受付を開始しました</h3>
+            <p class="news-excerpt">Webデザイナー・フロントエンドエンジニアを積極募集中。詳細は採用ページをご確認ください。</p>
+          </article>
+          <article class="news-card reveal">
+            <div class="news-meta">
+              <time datetime="2025-05-20">2025.05.20</time>
+              <span class="news-badge badge-press">プレスリリース</span>
+            </div>
+            <h3 class="news-title">NEXGEN Holdings様のグループサイトをリニューアル公開しました</h3>
+            <p class="news-excerpt">多言語対応・IR情報の一元管理を実現した新グループサイトが正式公開となりました。</p>
+          </article>
+          <article class="news-card reveal">
+            <div class="news-meta">
+              <time datetime="2025-04-15">2025.04.15</time>
+              <span class="news-badge badge-blog">ブログ</span>
+            </div>
+            <h3 class="news-title">2025年のWebデザイントレンド10選 ― AIとモーションの融合時代へ</h3>
+            <p class="news-excerpt">今年注目すべきWebデザインのキートレンドを、実例を交えてご紹介します。</p>
+          </article>
+          <article class="news-card reveal">
+            <div class="news-meta">
+              <time datetime="2025-03-01">2025.03.01</time>
+              <span class="news-badge badge-info">お知らせ</span>
+            </div>
+            <h3 class="news-title">オフィスを渋谷に移転しました</h3>
+            <p class="news-excerpt">2025年3月より新オフィス（渋谷岡本ビル5F）にて業務を開始しました。お近くにお越しの際はぜひご来訪ください。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="contact-body">
+        <div class="section-inner contact-inner">
+
+          <!-- 左カラム：タイトル＆情報 -->
+          <div class="contact-left reveal">
+            <p class="section-label">CONTACT</p>
+            <h2 class="section-title">お問い合わせ</h2>
+            <p class="contact-lead">お見積もり・ご相談は無料です。<br>お気軽にご連絡ください。<br>通常2営業日以内にご返信いたします。</p>
+            <ul class="contact-info">
+              <li>
+                <span class="ci-label">TEL</span>
+                <span>03-1234-5678</span>
+              </li>
+              <li>
+                <span class="ci-label">MAIL</span>
+                <span>info@axisdesign.co.jp</span>
+              </li>
+              <li>
+                <span class="ci-label">TIME</span>
+                <span>平日 10:00 – 18:00</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 右カラム：フォーム -->
+          <div class="contact-right reveal">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">お名前 <span class="required">必須</span></label>
+                  <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+                  <span class="form-error" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="company">会社名</label>
+                  <input type="text" id="company" name="company" placeholder="株式会社サンプル">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">メールアドレス <span class="required">必須</span></label>
+                <input type="email" id="email" name="email" placeholder="info@example.com" required>
+                <span class="form-error" id="emailError"></span>
+              </div>
+              <div class="form-group">
+                <label for="type">お問い合わせ種別 <span class="required">必須</span></label>
+                <div class="select-wrap">
+                  <select id="type" name="type" required>
+                    <option value="">選択してください</option>
+                    <option value="estimate">お見積もり依頼</option>
+                    <option value="consult">ご相談・ヒアリング</option>
+                    <option value="redesign">サイトリニューアル</option>
+                    <option value="other">その他</option>
+                  </select>
+                </div>
+                <span class="form-error" id="typeError"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="ご依頼の内容・ご要望をご記入ください" required></textarea>
+                <span class="form-error" id="messageError"></span>
+              </div>
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary btn-full">送信する</button>
+              </div>
+            </form>
+            <div id="formSuccess" class="form-success" hidden>
+              <div class="success-icon">
+                <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#00d4ff" stroke-width="2"/><path d="M14 24l8 8 12-14" stroke="#00d4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>送信が完了しました</h3>
+              <p>お問い合わせありがとうございます。<br>2営業日以内にご連絡いたします。</p>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /.contact-body -->
+      <footer id="footer">
+        <div class="footer-inner">
+          <div class="footer-logo">AXIS<span>design</span></div>
+          <nav class="footer-nav">
+            <a href="#service">Service</a>
+            <a href="#works">Works</a>
+            <a href="#about">About</a>
+            <a href="#news">News</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <p class="footer-copy">&copy; 2025 AXIS design Inc. All Rights Reserved.</p>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
